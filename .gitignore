@@ -1,0 +1,6 @@
+# .gitignore
+.env
+__pycache__/
+mars/
+venv/
+*.sqlite3
